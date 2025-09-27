@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta:__legacy__"
+
+[project]
+name = "embosser"
+version = "0.0.1"
+dependences = [
+    "graffito"
+]
+authors = [
+    {name = "Douglas LUman", email = "dluman@allegheny.edu"}
+]
+readme = "README.md"
+description = "Your premier Python redecorator."
